@@ -53,6 +53,8 @@ db.restaurantes.insertOne({
   tags: ["picante"], endereco: { rua: "Rua Lima e Silva, 10", bairro: "Cidade Baixa", cidade: "Porto Alegre" },
   cardapio: [ { codigo: "T1", nome: "Burrito", preco: 31.0, disponivel: true } ]
 });
+
+
 // 2.2 Novo cliente com _id personalizado
 db.clientes.insertOne({ _id: "c5", nome: "Eva Martins", email: "eva@email.com", cidade: "Curitiba" });
 // 2.3 Novo pedido referenciando cliente c5 e restaurante 4
